@@ -6,13 +6,13 @@
 
 `build.py` checks the game ID and `main.dol` before it uses a disc.
 
-## Finished programs, version 0.1.1
+## Finished programs, version 0.1.2
 
 | System | File | SHA-256 |
 | :--- | :--- | :--- |
-| Linux x86-64 | `power-rangers-dino-thunder-grue78-linux-x86_64.run` | `6039f47d729dce555d1e84203a710d74f8b5946dc51365876a6cf01502826d41` |
-| Windows x64 | `power-rangers-dino-thunder-grue78-windows-x86_64.exe` | `16f01305a7936e3563911dcc58b67c101d25e7c9e6b1c7ec958fa435cf614106` |
-| Android arm64 | `power-rangers-dino-thunder-grue78-android-arm64.apk` | `4b5eee3b265e49a0042fff1f2844586b29fb46121f7ba164c02000365fda91ed` |
+| Linux x86-64 | `power-rangers-dino-thunder-grue78-linux-x86_64.run` | `9c1f89de248ed32ce554bb8e7b808c96c16040ae9f90fc49361dddfeaafb98a4` |
+| Windows x64 | `power-rangers-dino-thunder-grue78-windows-x86_64.exe` | `6eb951d802fac805478fe9be60688823abc22443aa0032c96ddb9a48874fad8c` |
+| Android arm64 | `power-rangers-dino-thunder-grue78-android-arm64.apk` | `701431eaa912ee731c835da5705713d424931a7271ad11e4a000b48f91d6f834` |
 
 These record how the programs were made. They don't say how far the game has been played.
 
@@ -21,8 +21,8 @@ These record how the programs were made. They don't say how far the game has bee
 | Part | Source | Revision |
 | :--- | :--- | :--- |
 | Host | https://github.com/thebabyhippo303/Kami-No-Shinden | `5edcd97a8040bb4d02544514998df20b15785244` |
-| Renderer | https://github.com/thebabyhippo303/eye-of-providence | `v0.1.21` |
-| Lifter | https://github.com/thebabyhippo303/Nimbus-Lifter | `3afce85e80091062fe991789825548c9d95c1408` |
+| Renderer | https://github.com/thebabyhippo303/eye-of-providence | `v0.1.24` |
+| Lifter | https://github.com/thebabyhippo303/Nimbus-Lifter | `66c75eb4c045be1be1324e05ce33ac24fa9ce8c0` |
 | SDL 3.4.10 | https://github.com/libsdl-org/SDL | `12b34280415ec8418c864408b93d008a20a6530687ee613d60bfbd20411f2785` (archive SHA-256) |
 
 ## Third-party files in this repository
