@@ -7,11 +7,11 @@
 **Native static recompilation of *Power Rangers: Dino Thunder* (GameCube, USA · `GRUE78`) for Linux x86-64, Windows x64, and Android arm64**
 
 [![License: GPL-3.0-only](https://img.shields.io/badge/license-GPL--3.0--only-blue.svg)](LICENSE)
-[![Release: v0.1.2](https://img.shields.io/badge/Release-v0.1.2%20(Linux%20%2B%20Windows%20%2B%20Android)-brightgreen)](https://github.com/thebabyhippo303/Power-Rangers-Dino-Thunder-Recomp/releases/tag/v0.1.2)
+[![Release: v0.1.3](https://img.shields.io/badge/Release-v0.1.3%20(Linux%20%2B%20Windows%20%2B%20Android)-brightgreen)](https://github.com/thebabyhippo303/Power-Rangers-Dino-Thunder-Recomp/releases/tag/v0.1.3)
 [![Platform](https://img.shields.io/badge/platform-Linux%20x86--64%20%7C%20Windows%20x64%20%7C%20Android%20arm64-2f81f7.svg)](#quick-start)
-[![Host: Kami-No-Shinden](https://img.shields.io/badge/host-Kami--No--Shinden%205edcd97-8957e5.svg)](https://github.com/thebabyhippo303/Kami-No-Shinden)
+[![Host: Kami-No-Shinden](https://img.shields.io/badge/host-Kami--No--Shinden%206d4b543-8957e5.svg)](https://github.com/thebabyhippo303/Kami-No-Shinden)
 [![Lifter: Nimbus Lifter](https://img.shields.io/badge/lifter-Nimbus%20Lifter%2066c75eb-d29922.svg)](https://github.com/thebabyhippo303/Nimbus-Lifter)
-[![Renderer: Eye of Providence](https://img.shields.io/badge/renderer-Eye%20of%20Providence%20v0.1.24-0e8a16.svg)](https://github.com/thebabyhippo303/eye-of-providence)
+[![Renderer: Eye of Providence](https://img.shields.io/badge/renderer-Eye%20of%20Providence%20v0.1.26-0e8a16.svg)](https://github.com/thebabyhippo303/eye-of-providence)
 [![Visit nimbusrecomp.org](https://img.shields.io/badge/web-nimbusrecomp.org-ff69b4.svg)](https://nimbusrecomp.org)
 
 </div>
@@ -37,22 +37,22 @@ A native static-recompilation port of **Power Rangers: Dino Thunder** (GameCube,
 
 > **No game code or assets are in this repository or in any release.** You must supply your own legally dumped disc of the USA release (`GRUE78`). The launcher checks the game ID and `main.dol` SHA-256 (`06f94eea…3fe9`) before launching.
 
-[Quick Start](#quick-start) · [What's in v0.1.2](#whats-in-v012) · [Gameplay](#gameplay) · [Controls & Hotkeys](#controls--hotkeys) · [Building from Source](#building-from-source) · [License & Provenance](#license--provenance)
+[Quick Start](#quick-start) · [What's in v0.1.3](#whats-in-v013) · [Gameplay](#gameplay) · [Controls & Hotkeys](#controls--hotkeys) · [Building from Source](#building-from-source) · [License & Provenance](#license--provenance)
 
 ---
 
 ## Quick Start
 
-### Prebuilt Launchers ([`v0.1.2` on Releases](https://github.com/thebabyhippo303/Power-Rangers-Dino-Thunder-Recomp/releases/tag/v0.1.2))
+### Prebuilt Launchers ([`v0.1.3` on Releases](https://github.com/thebabyhippo303/Power-Rangers-Dino-Thunder-Recomp/releases/tag/v0.1.3))
 
 Download the standalone launcher for your platform, open it, pick your legally dumped USA `GRUE78` disc, and press **Play** — no coding or build toolchain required.
 
-| Platform | Download (`v0.1.2`) | Size | How to run |
+| Platform | Download (`v0.1.3`) | Size | How to run |
 | :--- | :--- | ---: | :--- |
-| **Linux x86-64** | [`power-rangers-dino-thunder-grue78-linux-x86_64.run`](https://github.com/thebabyhippo303/Power-Rangers-Dino-Thunder-Recomp/releases/download/v0.1.2/power-rangers-dino-thunder-grue78-linux-x86_64.run) | 131.6 MiB | `chmod +x power-rangers-dino-thunder-grue78-linux-x86_64.run && ./power-rangers-dino-thunder-grue78-linux-x86_64.run` |
-| **Windows x64** | [`power-rangers-dino-thunder-grue78-windows-x86_64.exe`](https://github.com/thebabyhippo303/Power-Rangers-Dino-Thunder-Recomp/releases/download/v0.1.2/power-rangers-dino-thunder-grue78-windows-x86_64.exe) | 70.8 MiB | Double-click to launch |
-| **Android arm64** | [`power-rangers-dino-thunder-grue78-android-arm64.apk`](https://github.com/thebabyhippo303/Power-Rangers-Dino-Thunder-Recomp/releases/download/v0.1.2/power-rangers-dino-thunder-grue78-android-arm64.apk) | 113.8 MiB | Install APK, choose your disc, and tap **Play** |
-| **Checksums** | [`SHA256SUMS`](https://github.com/thebabyhippo303/Power-Rangers-Dino-Thunder-Recomp/releases/download/v0.1.2/SHA256SUMS) | — | Verify download integrity |
+| **Linux x86-64** | [`power-rangers-dino-thunder-grue78-linux-x86_64.run`](https://github.com/thebabyhippo303/Power-Rangers-Dino-Thunder-Recomp/releases/download/v0.1.3/power-rangers-dino-thunder-grue78-linux-x86_64.run) | 131.6 MiB | `chmod +x power-rangers-dino-thunder-grue78-linux-x86_64.run && ./power-rangers-dino-thunder-grue78-linux-x86_64.run` |
+| **Windows x64** | [`power-rangers-dino-thunder-grue78-windows-x86_64.exe`](https://github.com/thebabyhippo303/Power-Rangers-Dino-Thunder-Recomp/releases/download/v0.1.3/power-rangers-dino-thunder-grue78-windows-x86_64.exe) | 70.9 MiB | Double-click to launch |
+| **Android arm64** | [`power-rangers-dino-thunder-grue78-android-arm64.apk`](https://github.com/thebabyhippo303/Power-Rangers-Dino-Thunder-Recomp/releases/download/v0.1.3/power-rangers-dino-thunder-grue78-android-arm64.apk) | 113.8 MiB | Install APK, choose your disc, and tap **Play** |
+| **Checksums** | [`SHA256SUMS`](https://github.com/thebabyhippo303/Power-Rangers-Dino-Thunder-Recomp/releases/download/v0.1.3/SHA256SUMS) | — | Verify download integrity |
 
 **Supported disc formats:** `.iso`, `.gcm`, `.nkit.iso`, `.rvz`, `.wia`, `.ciso`, `.gcz`, `.zip`, `.7z`, and `.rar` (including multi-part `.rar` archives on desktop).
 
@@ -60,28 +60,29 @@ Download the standalone launcher for your platform, open it, pick your legally d
 
 ## Real-Time AI (A.P.I.S)
 
-Eye of Providence `v0.1.24` integrates **[A.P.I.S — Asynchronous Pyramid Inference Shaders](https://github.com/thebabyhippo303/A.P.I.S-Asynchronous-Pyramid-Inference-Shaders)** for zero-stall real-time 4× texture upscaling directly on the GPU:
+Eye of Providence `v0.1.26` integrates **[A.P.I.S — Asynchronous Pyramid Inference Shaders](https://github.com/thebabyhippo303/A.P.I.S-Asynchronous-Pyramid-Inference-Shaders)** for zero-stall real-time 4× texture upscaling directly on the GPU:
 
 - **APIS Scout V2.1 (4×):** lightweight embedded real-time upscaler (~380K folded FP16 parameters) tailored for handhelds, iGPUs, and everyday GPUs.
 - **APIS Worker V2 (4×):** higher-quality embedded real-time upscaler (~4.09M folded FP16 parameters) tailored for discrete GPUs.
 - **Async off-thread compute & HD-pack lock:** runs on a dedicated worker thread and secondary GPU device so gameplay holds target frame rate without stalls. Press **`F9`** (or open **`F1` → AI**) to cycle **Off → Scout V2.1 → Worker V2 → Off**. When an HD texture pack is loaded, live AI locks off automatically (`Off (HD pack loaded)`).
 - **Alpha & format accuracy:** preserves specular/matte alpha masks, dual-IA8 alpha pairing, tiled Wrap/Mirror borders, and skips streaming FMV frames cleanly. See the [A.P.I.S repository](https://github.com/thebabyhippo303/A.P.I.S-Asynchronous-Pyramid-Inference-Shaders) for architecture details, visual comparisons, the technical write-up, and Pack Forge releases.
 
-## What's in `v0.1.2`
+## What's in `v0.1.3`
 
 - **Three platforms out of the box:** standalone launchers for **Linux x86-64**, **Windows x64**, and **Android arm64**.
+- **Rumble:** game vibration on controllers and Android handhelds at 33% strength by default; `F1` → Controls → Rumble switches it off or changes the strength.
 - **Measured performance:** **200+ FPS** uncapped on Intel integrated Arc graphics (Linux laptop).
-- **Vulkan rendering (1×–6×) on Eye of Providence `v0.1.24`:** includes the `v0.1.19` high-resolution wipe fix eliminating the 5× projected shadow-quad border seam around the Tyranno Zord, plus configurable internal resolution scaling, VSync, fullscreen, performance overlay (`F3`), and in-game menu (`F1`).
+- **Vulkan rendering (1×–6×) on Eye of Providence `v0.1.26`:** includes the `v0.1.19` high-resolution wipe fix eliminating the 5× projected shadow-quad border seam around the Tyranno Zord, plus configurable internal resolution scaling, VSync, fullscreen, performance overlay (`F3`), and in-game menu (`F1`).
 - **Controller upgrades (Eye of Providence `v0.1.18+`):** Full-range smooth radial sticks, per-axis stick inversion and stick swap, 1–10 C-stick sensitivity, fixed controller rebinding, and a live dual-stick monitor in `F1 -> Controls`.
 - **Saves, save states & HD texture packs:** Memory card saves, full-state save/load (`F5` / `F7` and `F1` menu), and custom HD texture pack support.
 - **Broad disc intake:** Reads uncompressed, compressed, and archived GameCube disc images directly without manual unpacking.
 
-### Release Stack (`v0.1.2`)
+### Release Stack (`v0.1.3`)
 
 | Component | Source | Revision |
 | :--- | :--- | :--- |
-| Host | [Kami-No-Shinden](https://github.com/thebabyhippo303/Kami-No-Shinden) | `main @ 5edcd97` |
-| Renderer | [Eye of Providence](https://github.com/thebabyhippo303/eye-of-providence) | `v0.1.24` |
+| Host | [Kami-No-Shinden](https://github.com/thebabyhippo303/Kami-No-Shinden) | `main @ 6d4b543` |
+| Renderer | [Eye of Providence](https://github.com/thebabyhippo303/eye-of-providence) | `v0.1.26` |
 | Translator | [Nimbus Lifter](https://github.com/thebabyhippo303/Nimbus-Lifter) | `main @ 66c75eb` |
 
 ---
